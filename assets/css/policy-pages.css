@@ -1,0 +1,65 @@
+/* Policy Pages Styling */
+.policy-content {
+    line-height: 1.8;
+    color: #424742;
+}
+
+.policy-content h3 {
+    color: #143A2B;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 40px 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #28a745;
+}
+
+.policy-content h3:first-child {
+    margin-top: 0;
+}
+
+.policy-content p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.policy-content ul {
+    margin: 20px 0;
+    padding-left: 30px;
+}
+
+.policy-content li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.policy-content li:before {
+    content: "•";
+    color: #28a745;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+.section-desc {
+    color: #6c757d;
+    font-style: italic;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .policy-content h3 {
+        font-size: 20px;
+        margin: 30px 0 15px 0;
+    }
+    
+    .policy-content p,
+    .policy-content li {
+        font-size: 14px;
+    }
+    
+    .policy-content ul {
+        padding-left: 20px;
+    }
+}

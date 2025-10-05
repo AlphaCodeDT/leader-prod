@@ -1,0 +1,17 @@
+.calculator-section .calculator-wrapper{background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(6,28,61,.06);padding:30px}
+.calculator-form-panel .panel-header{display:flex;align-items:center;gap:10px;margin-bottom:15px}
+.calculator-form-panel .panel-header h3{margin:0;font-size:20px}
+.calculator-form-panel .form-group{margin-bottom:16px}
+.calculator-form-panel .slider{width:100%}
+.calculator-form-panel .cost-breakdown{border-top:1px solid #e6eef5;margin-top:12px;padding-top:12px}
+.calculator-form-panel .cost-item{display:flex;justify-content:space-between;margin-bottom:6px}
+.calculator-form-panel .cost-item.total{font-weight:700}
+.calculator-results-panel .result-card{display:flex;gap:14px;border:1px solid #e6eef5;border-radius:12px;padding:16px;margin-bottom:14px}
+.calculator-results-panel .result-value{font-size:28px;font-weight:700}
+.calculator-results-panel .result-unit{opacity:.7}
+.whatsapp-btn-large{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;border:none;border-radius:24px;padding:12px 18px;font-weight:600}
+.subsidy-card{border:1px solid #e6eef5;border-radius:10px;padding:10px}
+.checkbox-wrapper{display:flex;align-items:center;gap:8px}
+.required-asterisk{color:#ff5c5c}
+.bg-light{background:#f4f8fb}
+
